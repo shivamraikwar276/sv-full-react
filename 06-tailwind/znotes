@@ -1,0 +1,26 @@
+/*
+
+
+
+pahle folder banaya
+
+server per run kiya
+
+folder per switch kiya
+
+npm install tailwindcss @tailwindcss/vite 
+install kiya , terminal par
+
+import tailwindcss from '@tailwindcss/vite'
+this line pate on "vite.config.js" folder
+
+
+tailwindcss()
+isko " plugins: [react(),tailwindcss()]," yaha per likhana hai.
+
+
+@import "tailwindcss"; // isko index.css file mai paste karna hai.
+
+
+
+*/

@@ -1,0 +1,16 @@
+
+.btn{
+    color: green;
+    background-color: rgb(235, 90, 114);
+    height: 200px;
+    width: 400px;
+    border-radius: 10px;;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo{
+    color: rgb(255, 0, 183);
+    background-color: rgb(30, 18, 240);
+}

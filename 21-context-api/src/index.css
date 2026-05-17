@@ -1,0 +1,40 @@
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+html,
+body{
+    height: 100%;
+    width: 100%;
+}
+
+.Nav{
+    height: 90px;
+    width: 100%;
+    font-size: x-large;
+    background-color: indigo;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    align-items: center;
+    font-style: italic;
+    background: linear-gradient(to right, rgb(14, 14, 116), rgb(57, 8, 93), rgb(6, 60, 60), rgba(128, 128, 128, 0.292), rgb(5, 5, 71));
+}
+
+.Nav2{
+    display: flex;
+    gap: 50px;
+}
+
+.button{
+    height: 40px;
+    width: 60px;;
+    border: 1px solid rgb(32, 22, 235);
+    border-radius: 5px;
+    background-color: transparent;
+    font-size: large;
+    background: linear-gradient(to right, red,yellow, blue);
+}

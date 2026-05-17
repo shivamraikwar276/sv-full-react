@@ -1,0 +1,21 @@
+
+
+.header{
+    margin-top: 20px;
+    color: red;
+    background-color: rgb(253, 253, 0);
+    border-radius: 10px;
+    height: 200px;
+    width: 400px;;;
+    text-align: center;
+    justify-content: space-around;
+    align-items: center;
+    display: flex;
+}
+
+.btn{
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+}
+

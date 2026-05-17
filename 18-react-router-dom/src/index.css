@@ -1,0 +1,38 @@
+
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+
+h1{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: 50%;
+    color: red;
+    font-size: 100px;
+}
+.HAC{
+    display: flex;
+    gap: 50px;
+    justify-content: space-between;
+    color: black;
+}
+
+.nav{
+    background-color: #24a7df;
+    height: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    font-size: x-large;
+    
+}
